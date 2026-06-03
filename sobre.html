@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Sobre — Alaya Brotas</title>
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+	<header class="navbar">
+		<div class="container nav-inner">
+			<a href="index.html" class="logo">Alaya <span>Brotas</span></a>
+			<nav class="nav-menu">
+				<a href="index.html">Início</a>
+				<a href="sobre.html">Sobre</a>
+				<a href="#servicos">Serviços</a>
+				<a href="contato.html">Contato</a>
+			</nav>
+			<button class="menu-toggle" aria-label="Abrir menu">☰</button>
+		</div>
+	</header>
+
+	<main class="container">
+		<section class="about-page">
+			<h1>Sobre a Alaya Brotas</h1>
+			<p class="lead">Há anos conectamos pessoas à natureza através de experiências seguras e emocionantes. Nossos guias são locais e apaixonados por Brotas.</p>
+
+			<div class="cards mt-24">
+				<article class="card">
+					<h3>Nossa História</h3>
+					<p>Começamos como um grupo de guias locais que queria compartilhar as belezas naturais da região com responsabilidade.</p>
+				</article>
+				<article class="card">
+					<h3>Segurança</h3>
+					<p>Equipamentos atualizados, treinamentos regulares e protocolos para garantir tranquilidade durante os passeios.</p>
+				</article>
+				<article class="card">
+					<h3>Sustentabilidade</h3>
+					<p>Práticas de baixo impacto ambiental e parcerias com a comunidade local para conservar a região.</p>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div class="footer-brand">Alaya Brotas</div>
+			<div class="footer-rights">© 2026 Alaya Brotas. Todos os direitos reservados.</div>
+		</div>
+	</footer>
+
+	<script>
+		const toggle = document.querySelector('.menu-toggle');
+		const menu = document.querySelector('.nav-menu');
+		toggle.addEventListener('click', ()=> menu.classList.toggle('open'));
+	</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+:root{
+	--accent:#0b5fff; /* azul */
+	--accent-2:#3ea8ff;
+	--sand:#f3f7ff;
+	--bg:#ffffff;
+	--text:#12233f;
+	--muted:#586684;
+	--radius:12px;
+	--gray-200:#e7eefb;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:var(--text);background:#fff}
+
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* NAVBAR */
+.navbar{background:#fff;border-bottom:1px solid var(--gray-200);position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:800;color:var(--accent);text-decoration:none;font-size:1.2rem}
+.logo span{color:var(--accent-2)}
+.nav-menu{display:flex;gap:18px;align-items:center}
+.nav-menu a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:8px;transition:all .18s ease}
+.nav-menu a:hover{background:var(--sand);color:var(--accent);transform:translateY(-2px)}
+.menu-toggle{display:none;background:transparent;border:0;font-size:1.25rem}
+
+/* HERO */
+.hero{padding:56px 0;background:linear-gradient(180deg, rgba(11,95,255,0.06), transparent)}
+.hero-inner{display:flex;gap:36px;align-items:center}
+.hero-text{flex:1}
+.hero-text h1{font-size:clamp(1.6rem,3.6vw,2.6rem);margin:0 0 12px}
+.hero-text p{color:var(--muted);line-height:1.6;margin:0 0 18px}
+
+
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;cursor:pointer;transition:all .18s}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 30px rgba(11,95,255,0.12)}
+.btn.primary:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(11,95,255,0.16)}
+
+/* ABOUT & CARDS */
+.about h2,.servicos h2,.depoimentos h2,.contato h2{margin-top:0;color:var(--accent)}
+.lead{color:var(--muted);max-width:70%;}
+.cards{display:flex;gap:18px;align-items:stretch;margin-top:18px}
+.card{background:#fff;border-radius:var(--radius);padding:18px;box-shadow:0 10px 30px rgba(8,20,16,0.04);flex:1}
+.card h3{color:var(--accent);}
+.card h3{margin:0 0 8px}
+
+.mt-24{margin-top:24px}
+
+/* Services grid */
+.grid-4{flex-wrap:wrap}
+.grid-4 .card{flex:1 1 calc(33.333% - 18px);min-width:240px}
+
+@media (min-width:1100px){
+	.grid-4 .card{flex:1 1 calc(20% - 18px)}
+}
+.service .icon{font-size:30px;margin-bottom:8px}
+
+/* Testimonials */
+.depoimentos .testimonials{display:flex;gap:16px;align-items:stretch;margin-top:16px}
+.testimonial{padding:18px}
+.testimonial p{margin:0 0 12px}
+.testimonial cite{color:var(--muted);font-size:0.9rem}
+
+/* Contact form */
+.contact-form{max-width:720px}
+.form-row{display:flex;flex-direction:column;margin-bottom:14px}
+.form-row label{font-weight:600;margin-bottom:6px}
+.form-row input,.form-row textarea,.form-row select{padding:12px;border-radius:10px;border:1px solid var(--gray-200);background:#fff;outline:none;transition:box-shadow .12s,transform .12s}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{box-shadow:0 8px 20px rgba(11,95,255,0.08);transform:translateY(-2px);border-color:var(--accent)}
+
+/* Footer */
+.site-footer{background:var(--sand);border-top:1px solid rgba(0,0,0,0.04);padding:22px 0;margin-top:36px}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.footer-brand{font-weight:800;color:var(--accent)}
+.socials a{display:inline-block;margin-left:8px;padding:6px 8px;border-radius:8px;background:#fff;color:var(--muted);text-decoration:none}
+
+/* Responsive */
+@media (max-width:900px){
+	.hero-inner{flex-direction:column-reverse;text-align:center}
+	.lead{max-width:100%}
+	.cards{flex-direction:column}
+	.depoimentos .testimonials{flex-direction:column}
+	.footer-inner{flex-direction:column;align-items:flex-start}
+}
+
+@media (max-width:720px){
+	.nav-menu{display:none;position:absolute;right:20px;top:64px;background:#fff;padding:12px;border-radius:10px;box-shadow:0 10px 30px rgba(16,24,40,0.08);flex-direction:column}
+	.nav-menu.open{display:flex}
+	.menu-toggle{display:inline-block}
+	.hero{padding:28px 0}
+	.grid-4 .card{flex:1 1 100%}
+}
+
+/* Utilities */
+.mt-12{margin-top:12px}
+.text-center{text-align:center}
+

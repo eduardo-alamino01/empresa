@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alaya Brotas — Aventuras e Ecoturismo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Alaya <span>Brotas</span></a>
+      <nav class="nav-menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#reservas">Reservas</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Viva Aventuras Inesquecíveis em Brotas</h1>
+          <p>Explore rios, cachoeiras e trilhas com segurança e emoção. Pacotes para todos os níveis com guias locais experientes.</p>
+          <a href="#servicos" class="btn primary">Conhecer Passeios</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <!-- Ilustração: montanhas, rio e caiaque -->
+          <svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#0b6f61"/><stop offset="1" stop-color="#19a974"/></linearGradient>
+            </defs>
+            <rect width="480" height="320" rx="18" fill="#fbfcfb"/>
+            <g transform="translate(20,20)">
+              <path d="M0 220 C80 140 160 140 240 220 L240 240 L0 240 Z" fill="#dff7ef"/>
+              <path d="M120 140 L160 80 L200 140 Z" fill="#dff7ef"/>
+              <path d="M260 140 L300 72 L340 140 Z" fill="#e6f9ee"/>
+              <rect x="60" y="170" width="320" height="20" rx="10" fill="url(#g2)"/>
+              <circle cx="120" cy="200" r="18" fill="#0b6f61"/>
+              <rect x="200" y="190" width="80" height="18" rx="8" fill="#ffe6c9"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <h2>Sobre a Alaya Brotas</h2>
+      <p class="lead">Somos especializada em turismo de aventura em Brotas: experiências guiadas, foco em segurança e contato com a natureza.</p>
+
+      <div class="cards mt-24">
+        <article class="card">
+          <h3>Guias Locais</h3>
+          <p>Equipe com amplo conhecimento da região e treinamentos de resgate e primeiros socorros.</p>
+        </article>
+        <article class="card">
+          <h3>Experiências</h3>
+          <p>Passeios para todos os níveis: desde famílias até aventureiros experientes.</p>
+        </article>
+        <article class="card">
+          <h3>Sustentabilidade</h3>
+          <p>Atuamos com práticas responsáveis para preservar trilhas e rios.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicos" class="servicos container">
+      <h2>Nossos Passeios</h2>
+      <p class="lead">Escolha entre atividades emocionantes e seguras — temos opções para famílias, grupos e aventureiros.</p>
+      <div class="cards grid-4">
+        <article class="service card">
+          <div class="icon">🏕️</div>
+          <h3>Day Use</h3>
+          <p>Dia completo na natureza com infraestrutura, trilhas leves e área para descanso.</p>
+        </article>
+        <article class="service card">
+          <div class="icon">🌳</div>
+          <h3>Arvorismo</h3>
+          <p>Circuitos de pontes e plataformas para vivenciar a floresta de outra perspectiva.</p>
+        </article>
+        <article class="service card">
+          <div class="icon">🎢</div>
+          <h3>Tirolesa</h3>
+          <p>Descida emocionante com vistas panorâmicas e equipamento certificado.</p>
+        </article>
+        <article class="service card">
+          <div class="icon">🚣</div>
+          <h3>Rafting</h3>
+          <p>Corrida em corredeiras seguras com instrutores experientes.</p>
+        </article>
+        <article class="service card">
+          <div class="icon">🛶</div>
+          <h3>Boia Cross</h3>
+          <p>Descida de boia em trechos divertidos do rio, ótima para grupos e famílias.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="reservas" class="reservas container">
+      <h2>Faça sua Reserva</h2>
+      <p class="lead">Reserve seu passeio em poucos passos. Enviaremos confirmação por e-mail ou telefone.</p>
+      <form id="bookingForm" class="contact-form">
+        <div class="form-row">
+          <label for="activity">Atividade</label>
+          <select id="activity" name="activity" required>
+            <option value="">Selecione...</option>
+            <option value="dayuse">Day Use</option>
+            <option value="arvorismo">Arvorismo</option>
+            <option value="tirolesa">Tirolesa</option>
+            <option value="rafting">Rafting</option>
+            <option value="boiacross">Boia Cross</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="date">Data</label>
+          <input id="date" name="date" type="date" required>
+        </div>
+        <div class="form-row">
+          <label for="people">Pessoas</label>
+          <input id="people" name="people" type="number" min="1" value="2" required>
+        </div>
+        <div class="form-row">
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="emailb">E-mail</label>
+          <input id="emailb" name="emailb" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="phone">Telefone</label>
+          <input id="phone" name="phone" type="tel">
+        </div>
+        <div class="form-row">
+          <button type="submit" class="btn primary">Solicitar Reserva</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="contato container">
+      <h2>Fale com a gente</h2>
+      <form action="#" class="contact-form">
+        <div class="form-row">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome" required>
+        </div>
+        <div class="form-row">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="seu@exemplo.com" required>
+        </div>
+        <div class="form-row">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="6" placeholder="Como podemos ajudar?" required></textarea>
+        </div>
+        <div class="form-row">
+          <button type="submit" class="btn primary">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Alaya Brotas</div>
+      <div class="footer-rights">© 2026 Alaya Brotas. Todos os direitos reservados.</div>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Twitter">tw</a>
+        <a href="#" aria-label="Facebook">fb</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu toggle para mobile
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.nav-menu');
+    toggle.addEventListener('click', ()=>{
+      menu.classList.toggle('open');
+    });
+    // Processa o formulário de reservas
+    const bookingForm = document.getElementById('bookingForm');
+    if(bookingForm){
+      bookingForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        const data = new FormData(bookingForm);
+        const summary = `Reserva solicitada:\nAtividade: ${data.get('activity')}\nData: ${data.get('date')}\nPessoas: ${data.get('people')}\nNome: ${data.get('name')}\nE-mail: ${data.get('emailb')}\nTelefone: ${data.get('phone')}`;
+        alert(summary + '\n\nEntraremos em contato para confirmar sua reserva.');
+        bookingForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>
